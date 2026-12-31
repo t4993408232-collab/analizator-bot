@@ -43,3 +43,10 @@ Telegram-проект из трёх частей в одном FastAPI-прил�
 
 `.github/workflows/ci.yml` — компиляция + офлайн-тесты (`tests/test_sanity.py`,
 `tests/test_tender.py`) на каждый push/PR.
+
+## Дизайн-скиллы
+
+Четыре набора (Impeccable, UI UX Pro Max, Taste Skill, Emil Kowalski) лежат в
+`.agents/skills/` для всех ИИ-агентов; `.claude/skills/` — ссылки на них. Какой
+когда брать — в `AGENTS.md`, источники и версии — в `.agents/README.md`.
+Боту они не нужны, только для задач с интерфейсом.
